@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:07:05.896Z",
+  "generated_at": "2026-12-04T06:44:44.064Z",
   "items": {
     "problem:1058": {
       "kind": "problem",
@@ -371,6 +371,17 @@
       "path": "math/0039-bias-variance-decomposition",
       "first_solved_at": "2026-12-04T06:07:04.680Z",
       "last_pushed_at": "2026-12-04T06:07:04.680Z"
+    },
+    "math:6": {
+      "kind": "math",
+      "id": "6",
+      "title": "Optimization: Convexity and Critical Points",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/6",
+      "path": "math/0006-optimization-convexity-and-critical-points",
+      "first_solved_at": "2026-12-04T06:44:42.954Z",
+      "last_pushed_at": "2026-12-04T06:44:42.954Z"
     }
   }
 }
