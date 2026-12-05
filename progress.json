@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:02:58.057Z",
+  "generated_at": "2026-12-05T10:28:24.684Z",
   "items": {
     "problem:1058": {
       "kind": "problem",
@@ -393,6 +393,17 @@
       "path": "math/0043-model-selection-cv-aic-and-bic",
       "first_solved_at": "2026-12-04T08:02:56.975Z",
       "last_pushed_at": "2026-12-04T08:02:56.975Z"
+    },
+    "math:17": {
+      "kind": "math",
+      "id": "17",
+      "title": "Covariance and Correlation",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/17",
+      "path": "math/0017-covariance-and-correlation",
+      "first_solved_at": "2026-12-05T10:28:23.756Z",
+      "last_pushed_at": "2026-12-05T10:28:23.756Z"
     }
   }
 }
