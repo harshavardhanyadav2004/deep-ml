@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:00:32.023Z",
+  "generated_at": "2026-12-07T15:09:36.018Z",
   "items": {
     "problem:1058": {
       "kind": "problem",
@@ -415,6 +415,17 @@
       "path": "math/0016-eigendecomposition-and-svd",
       "first_solved_at": "2026-12-07T15:00:30.930Z",
       "last_pushed_at": "2026-12-07T15:00:30.930Z"
+    },
+    "math:24": {
+      "kind": "math",
+      "id": "24",
+      "title": "Information Theory: Entropy",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/24",
+      "path": "math/0024-information-theory-entropy",
+      "first_solved_at": "2026-12-07T15:09:34.980Z",
+      "last_pushed_at": "2026-12-07T15:09:34.980Z"
     }
   }
 }
